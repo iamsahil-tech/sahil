@@ -19,7 +19,13 @@
 
 // }
 
-let btn1 = document.querySelector("#btn1");
-btn1.addEventListener("click",()=>{
+// let btn1 = document.querySelector("#btn1");
+// btn1.addEventListener("click",()=>{
     
-})
+// })
+function add(a,b){
+    s=a+b;
+    return s;
+}
+let val=add(10,20);
+console.log(val);
