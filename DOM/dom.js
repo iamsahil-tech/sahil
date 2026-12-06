@@ -36,3 +36,19 @@ function sub(a,b){
 }
 let val2=sub(20,10);
 console.log(val2);
+
+
+function add(a,b){
+    s=a+b;
+    return s;
+}
+let val=add(10,20);
+console.log(val);
+
+function sub(a,b){
+    s=a-b;
+    return s;
+}
+let val2=sub(20,10);
+console.log(val2);
+
