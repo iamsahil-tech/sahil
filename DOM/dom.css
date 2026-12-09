@@ -8,3 +8,11 @@ div{
     text-align:center;
 }
 
+body{
+    background-color:lightgreen;
+    text-align:center;
+}
+box-1{
+    background-image: url("box1.png");
+    background-size: cover;
+}

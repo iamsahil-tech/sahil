@@ -184,3 +184,11 @@ span{
     background-image: url("box3.png");
     background-size: cover;
 }
+.box-4{
+    background-image: url("box4.png");
+    background-size: cover;
+}
+
+.border:hover{
+    border: 2px solid #febd68;
+}
