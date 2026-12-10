@@ -51,3 +51,7 @@ function sub(a,b){
 }
 let val3=sub(20,10);
 console.log(val3);
+let btn1=document.querySelector("#btn1");
+btn1.addEventListener("click",()=>{
+    let box1=document.querySelector(".box-1");      
+    
